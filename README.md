@@ -1,10 +1,12 @@
 # SQL Toolkit
 
-MyPaste extension `com.mypaste.sql` (version `5.3.2`).
+MyPaste extension `com.mypaste.sql` (version `5.3.3`).
 
 这个页面也列在 ⌘K 启动器里：输入 `>` 找到「SQL」即可打开。
 
 七种方言的 SQL 工作区，只在正文是 SQL 语句时出现：按 SQL Style Guide 美化（关键字大写、子句右对齐、可选目标行宽），编辑器高亮、语法问题列表与压缩都在页面内完成；解析不了的语句原样保留并标出位置，不执行 SQL、不联网；复制由宿主写入剪贴板。
+
+在设置窗口里按 Cmd+D 把页面拆成独立窗口时，编辑器里的 SQL 与读者选的方言会一起过去，第二个窗口就地重新画出检查结果，不重新执行。
 
 同一个页面也是设置窗口里的 SQL 菜单页（`menus[]`）：没有条目时它开在编辑器上，粘贴或输入 SQL 即可开始，复制记成一条新记录。
 
