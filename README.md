@@ -1,6 +1,6 @@
 # SQL Toolkit
 
-MyPaste extension `com.mypaste.sql` (version `5.3.1`).
+MyPaste extension `com.mypaste.sql` (version `5.3.2`).
 
 这个页面也列在 ⌘K 启动器里：输入 `>` 找到「SQL」即可打开。
 
