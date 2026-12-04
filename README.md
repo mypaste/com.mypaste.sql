@@ -35,6 +35,12 @@ Copyright (c) 2026 Casper Smith) for SQL parsing and layout. Its license text
 sits in the head of `src/preview.html`, because the generated page is the whole
 archive.
 
+## 致谢
+
+页面内置 sqlriver（MIT）：https://github.com/vinsidious/sqlriver ，负责解析与按 SQL Style Guide 排版：https://www.sqlstyle.guide/ 。高亮、压缩与诊断由本扩展自己实现。
+
+窗口、主题与剪贴板由 MyPaste 宿主提供：https://github.com/mypaste 。
+
 ## License
 
 MIT. See [LICENSE](LICENSE).
